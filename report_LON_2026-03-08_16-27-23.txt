@@ -1,0 +1,17 @@
+NETWORK REACHABILITY REPORT
+---------------------------------
+Site: 10
+Generated: 2026-03-08_16-27-23
+
+Device Status:
+---------------------------------
+Lon_cs1 → 192.168.126.128 → DOWN
+Lon_R1 → 192.168.1.129 → UP
+Lon_AS1 → 192.168.126.130 → DOWN
+Lon_AP1 → 192.168.126.131 → DOWN
+LON_CS2 → 192.168.126.132 → DOWN
+
+----------- Summary -----------
+Total devices: 5
+Reachable: 1
+Unreachable: 4

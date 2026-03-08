@@ -1,0 +1,10 @@
+﻿Device_ip,Hostname,Site,City,Country,Device_type
+192.168.126.128,Lon_cs1,LON,London,UK,Switch
+192.168.126.129,Lon_R1,LON,London,UK,Router
+192.168.126.130,Lon_AS1,LON,London,UK,Switch
+192.168.1.2,DEL_CS1,Del,Delhi,IND,Switch
+192.168.1.3,Del_cs1,Del,Delhi,IND,Router
+192.168.126.131,Lon_AP1,LON,London,London,AP
+192.168.126.132,LON_CS2,LON,London,London,Switch
+10.10.10.10,HON_CS1,HON,Honolulu,USA,Switch
+10.10.10.11,HON_CS2,hon,Honolulu,USA,Switch
